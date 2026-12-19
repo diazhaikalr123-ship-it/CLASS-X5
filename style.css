@@ -442,6 +442,37 @@ footer {
     content-visibility: auto;
 }
 
+
+/* PERBAIKAN HERO MOBILE */
+
+.hero-content {
+    width: 100%;
+    max-width: 900px;
+    padding: 20px;
+    margin: 0 auto;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 10vw, 100px);
+    line-height: 1.1;
+    max-width: 100%;
+    overflow-wrap: break-word;
+    margin: 10px auto;
+}
+
+.hero-content p {
+    max-width: 100%;
+    overflow-wrap: break-word;
+    box-sizing: border-box;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+
 #anggota {
     display: none;
 }
