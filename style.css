@@ -482,3 +482,26 @@ body {
     aspect-ratio: 16 / 9;
     object-fit: cover;
 }
+
+
+/* UKURAN JUDUL X5 MEMORIES */
+
+.hero h1 {
+    font-size: 38px !important;
+    line-height: 1.2;
+    letter-spacing: 2px;
+    width: 100%;
+    max-width: 100%;
+    margin: 15px auto;
+    padding: 0 10px;
+    box-sizing: border-box;
+    overflow-wrap: anywhere;
+}
+
+.hero-content p {
+    font-size: 15px;
+    line-height: 1.6;
+    padding: 0 10px;
+    box-sizing: border-box;
+}
+
